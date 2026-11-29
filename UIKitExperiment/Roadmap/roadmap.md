@@ -7,8 +7,8 @@ Phase 1: UIKit Fundamentals
 3. UIKit and the Model-View-Controller (MVC) Pattern✅
 4. UIKit Class Hierarchy✅
 5. NSObject and Its Role in UIKit✅
-6. UIResponder and the Responder Hierarchy
-7. UIApplication and Application Entry Points
+6. UIResponder and the Responder Hierarchy✅
+7. UIApplication and Application Entry Points✅
 8. UIApplicationDelegate
 9. UIScene and UIWindowScene
 10. UISceneDelegate

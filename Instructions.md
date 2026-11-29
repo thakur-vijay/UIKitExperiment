@@ -28,7 +28,7 @@ Prioritize practical understanding over unnecessary theory.
 I will provide the following information:
 
 - **Phase:** 1
-- **Topic:** NSObject and Its Role in UIKit
+- **Topic:** UIApplicationDelegate
 - **Platform:** iOS
 - **Language:** Swift
 - **Framework:** UIKit
