@@ -28,7 +28,7 @@ Prioritize practical understanding over unnecessary theory.
 I will provide the following information:
 
 - **Phase:** 1
-- **Topic:** UIApplicationDelegate
+- **Topic:** UIScene and UIWindowScene
 - **Platform:** iOS
 - **Language:** Swift
 - **Framework:** UIKit

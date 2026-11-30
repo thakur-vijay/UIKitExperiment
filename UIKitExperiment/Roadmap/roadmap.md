@@ -9,8 +9,8 @@ Phase 1: UIKit Fundamentals
 5. NSObject and Its Role in UIKit✅
 6. UIResponder and the Responder Hierarchy✅
 7. UIApplication and Application Entry Points✅
-8. UIApplicationDelegate
-9. UIScene and UIWindowScene
+8. UIApplicationDelegate✅
+9. UIScene and UIWindowScene✅
 10. UISceneDelegate
 11. UIWindow
 12. UIView
