@@ -11,8 +11,8 @@ Phase 1: UIKit Fundamentals
 7. UIApplication and Application Entry Points✅
 8. UIApplicationDelegate✅
 9. UIScene and UIWindowScene✅
-10. UISceneDelegate
-11. UIWindow
+10. UISceneDelegate✅
+11. UIWindow✅
 12. UIView
 13. UIViewController
 14. UIControl

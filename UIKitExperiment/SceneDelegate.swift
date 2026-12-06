@@ -23,7 +23,8 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         //        let rootViewController = TaskListViewController()
 //        let rootViewController = HierarchyInspectorViewController()
 //        let rootViewController = NSObjectInspectorViewController()
-        let rootViewController = ResponderHierarchyViewController()
+//        let rootViewController = ResponderHierarchyViewController()
+        let rootViewController = UIViewDemoViewController()
         
         window.rootViewController = rootViewController
         
