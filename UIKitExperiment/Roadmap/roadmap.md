@@ -13,7 +13,7 @@ Phase 1: UIKit Fundamentals
 9. UIScene and UIWindowScene✅
 10. UISceneDelegate✅
 11. UIWindow✅
-12. UIView
+12. UIView✅
 13. UIViewController
 14. UIControl
 15. UIEvent
